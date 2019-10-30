@@ -1,6 +1,6 @@
 Welcome to the Omada-Test wiki!
 
-Test jest napisany na podstawie maila i jest bazą pod kolejne testy.
+Test jest napisany na podstawie maila "Zadanie - Omada" i jest bazą pod kolejne testy.
 Test uruchamiamy poprzez testNG z tej lokalizacji: Template\src\test\java\tests
 Wszystkie potrzebne biblioteki są zaciągane przez mavena. Lista znajduje się w pliku pom.xml
 W sekcji @BeforTest możemy ustawić przeglądarkę oraz jej parametry (domyślnie jest to chrome)
