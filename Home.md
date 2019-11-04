@@ -1,6 +1,6 @@
 Welcome to the iPresence technical test for QA
 
-1. The example of manual test cases for https://www.phptravels.net/thhotels/checkout/Ambassador%20Bangkok%20Hotel are storage in excel in project folder named Test Cases.xlsx
+1. The example of manual test cases for https://www.phptravels.net/thhotels/checkout/Ambassador%20Bangkok%20Hotel are storage in excel named Test Cases.xls in project folder.
 
 2. For test automation i use Java + maven + testNG. For run all tests I created testNG file FullRegression.xml. For run it just use cmd in project folder with command "mvn clean test -DtestngFile=FullRegression.xml". If you want to run only one test use for example "Book_Wrong_CardNumber.xml" insted of "FullRegression.xml". I created testNG files for all of tests.
 List of tests you can run:
