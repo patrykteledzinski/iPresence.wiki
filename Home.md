@@ -22,5 +22,5 @@ List of tests you can run:
 I used only one page in tests because I need to test only booking for one hotel.
 4. I do not understand why you want to use Selenium Grid when we automate only one browser on one device but i know how to used it to run tests parallel.
 5. That page "phptravels.net" works for me vary bad, and when I finished writing tests the new popups start to apears and failing my tests, I hope you will take this into consideration.
-6. All time I know how to upgrade that tests framework and always you can add plenty of assertions.
+6. Still I know how to upgrade that tests framework and always you can add plenty of assertions.
 
